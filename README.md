@@ -4,8 +4,6 @@ Aplikasi **WebGIS interaktif** untuk memetakan ketersediaan, persebaran lokasi, 
 
 Proyek ini disusun untuk memenuhi tugas **Ujian Akhir Semester (UAS) Mata Kuliah Geoinformatika**, Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Lambung Mangkurat (2026).
 
-**Live WebGIS (GitHub Pages):** https://nabnna.github.io/WebGIS/
-
 ## Anggota Kelompok 8
 
 | Nama | NIM |
