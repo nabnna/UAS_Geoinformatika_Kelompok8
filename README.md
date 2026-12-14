@@ -44,27 +44,34 @@ Data utama bersumber dari dataset *Daftar Bank Sampah di Kota Banjarmasin Tahun 
 
 ---
 
-## Struktur Repositori
+## Repositori Terkait
 
-- `index.html` — Halaman utama **Dashboard Persebaran Bank Sampah Kota Banjarmasin** yang ditayangkan melalui GitHub Pages.
-- `Map Persebaran Bank Sampah/` & `Map Jumlah Bank Sampah/` — Berkas peta interaktif hasil ekspor `qgis2web` (HTML, CSS, JavaScript/GeoJSON berbasis Leaflet) untuk mode layar penuh masing-masing peta.
-- `Gambar/` — Dokumentasi foto lokasi dari 112 unit bank sampah yang ditampilkan pada panel informasi.
+- **Live WebGIS (GitHub Pages):** https://nabnna.github.io/WebGIS/
+- **Repositori Source Code & Hosting WebGIS:** https://github.com/nabnna/WebGIS
+
+---
+
+## Struktur Repositori (Arsip Data & Proyek QGIS)
+
+Repositori ini memuat seluruh berkas pengolahan data spasial dan proyek QGIS, sedangkan *source code* serta *hosting* aplikasi WebGIS dikelola pada repositori terpisah (`nabnna/WebGIS`) yang mencakup `index.html`, `Map Persebaran Bank Sampah/`, dan `Map Jumlah Bank Sampah per Kecamatan/`.
+
 - `Layer/` — Layer batas administrasi Kota Banjarmasin dan lima wilayah kecamatan hasil ekstraksi QuickOSM.
+- `Gambar/` — Dokumentasi foto lokasi dari 112 unit bank sampah yang ditampilkan pada panel informasi.
 - `Titik Koordinat Bank Sampah 2025.csv` — Dataset tabular atribut dan koordinat geografis bank sampah.
 - `Titik Koordinat.gpkg` — Layer vektor titik lokasi 112 bank sampah (GeoPackage).
 - `jumlah_bank_sampah_per_kecamatan.gpkg` — Layer poligon hasil analisis spasial jumlah bank sampah per kecamatan (GeoPackage).
-- `WebGIS Bank Sampah.qgz` — File proyek utama pemetaan di QGIS.
+- `WebGIS Bank Sampah.qgz` — File proyek utama pemetaan di QGIS[cite: 17].
 
 ---
 
 ## Cara Menjalankan Proyek
 
-### 1. Akses Langsung via Web Hosting (GitHub Pages)
+### 1. Akses Langsung WebGIS (Online)
 Buka aplikasi secara langsung melalui peramban web tanpa perlu instalasi:
 - https://nabnna.github.io/WebGIS/
 
 ### 2. Menjalankan WebGIS secara Lokal
-1. *Clone* repositori ini ke komputer Anda:
+1. *Clone* repositori khusus WebGIS:
    ```bash
    git clone [https://github.com/nabnna/WebGIS.git](https://github.com/nabnna/WebGIS.git)
    cd WebGIS
